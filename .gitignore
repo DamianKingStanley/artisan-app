@@ -18,8 +18,41 @@ expo-env.d.ts
 *.key
 *.mobileprovision
 
+# dependencies
+node_modules/
 # Metro
 .metro-health-check*
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+app-example
+
+# generated native folders
+/ios
+/android
 
 # debug
 npm-debug.*
